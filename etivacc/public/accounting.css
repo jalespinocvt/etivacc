@@ -1,0 +1,4 @@
+
+.account-tabs{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 18px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.account-tabs a{padding:9px 13px;text-decoration:none;color:var(--navy);border:1px solid var(--line);background:#fff;font-size:12px}
+.account-tabs a.selected{background:var(--navy);color:#fff;border-color:var(--navy);font-weight:700}
